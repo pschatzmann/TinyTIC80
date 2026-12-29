@@ -1,0 +1,814 @@
+{
+  "generated_at": "2026-12-10T13:51:48.777074+00:00",
+  "tic80_source_dir": "/home/pschatzmann/Development/Games/TIC-80",
+  "tic80_git_commit": "7ef43af8ff4f26a71ac963cb60b1026e673d12af",
+  "migrate_script": "tools/migrate_from_tic80.py",
+  "note": "Generated files listed here live flat in src/, alongside hand-written files like TIC80.h/TIC80.cpp which are NOT listed here and are never touched by this script.",
+  "files": [
+    {
+      "upstream_path": "src/fftdata.c",
+      "generated_as": "fftdata.c",
+      "sha256_upstream": "613412df0363fb2fe2b4f2c490039cd49010e9b41e3f7ff7377f5472fecc3caf",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/vqtdata.c",
+      "generated_as": "vqtdata.c",
+      "sha256_upstream": "368face45b6633122917ca2cc8d1d040bb47391a25763db8b964c3db19dece6e",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/core/core.c",
+      "generated_as": "core.c",
+      "sha256_upstream": "4f19faef25307a463ebc8f5e1d0693c38593d485276aa060354cbd2b92aba9dc",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/core/draw.c",
+      "generated_as": "draw.c",
+      "sha256_upstream": "c3d3bbe68a169f4ab664fe1c9bfd7623c833db1b3cebed07eaeaaff29211b4b7",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/core/io.c",
+      "generated_as": "io.c",
+      "sha256_upstream": "532f714a67d1047e072f6fd29cf21ee4f0fbb12ab9bc313f07d119e9486b2dd5",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/core/sound.c",
+      "generated_as": "sound.c",
+      "sha256_upstream": "d94eff82c4d608cd3adecbaa7ded3fb474c9b588e6cb97cfc0713ad1058c1302",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/tic.c",
+      "generated_as": "tic.c",
+      "sha256_upstream": "ab2ec1bffbc66a7ecb45ea6bf5e575d7c31d960bf2393a6c72821b8784e3be8d",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/cart.c",
+      "generated_as": "cart.c",
+      "sha256_upstream": "1c635f22464bb4e372687fa3886926ae31d5f51adb7ff243fe8963939c04c320",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/tools.c",
+      "generated_as": "tools.c",
+      "sha256_upstream": "36695d58b20ddca12389b379d31e472b370d8266c2f52707c059dd689eaac7b5",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/fontmap.c",
+      "generated_as": "fontmap.c",
+      "sha256_upstream": "129c0f1aca3715d67c4ccac64018b91e712f73f1cf025632a7f753d65fc5ba6c",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/tilesheet.c",
+      "generated_as": "tilesheet.c",
+      "sha256_upstream": "6909911c569b9eecb7c3f1389800b52265c2f6c4e9f5bef0952c26d81b80d12e",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/script.c",
+      "generated_as": "script.c",
+      "sha256_upstream": "2702cb4b3d554b9ec4518362a49aef2874f5412a7c814f421afc7ae75d20031f",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/fft.c",
+      "generated_as": "fft.c",
+      "sha256_upstream": "e6a374a6ac6bcfa55a4ce5a1d7ed1a52917c85fcb03aadba441ab203276dea38",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/ext/vqt.c",
+      "generated_as": "vqt.c",
+      "sha256_upstream": "9ee47d7ac3d420ebb2e69120d3dc97df8b68c0a5f91eb8360dee0a0561a1ab86",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/ext/vqt_kernel.c",
+      "generated_as": "vqt_kernel.c",
+      "sha256_upstream": "e5164b81960cd550c1c50b302495179b44571da2549da141152a5384befa925e",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/ext/kiss_fft.c",
+      "generated_as": "kiss_fft.c",
+      "sha256_upstream": "90064ab19c2fe2dc26b1e4970f9266e9c4d19f7097f31b3101533f4392e50bec",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/kiss_fftr.c",
+      "generated_as": "kiss_fftr.c",
+      "sha256_upstream": "128b651120725e8d55f6b9edf5d44b06dc022b260894eac078c6ff8aa7159561",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/fftdata.h",
+      "generated_as": "fftdata.h",
+      "sha256_upstream": "166c02197cf6d00dc8757ea9c483b0f085d3f82beb197911f84c8d4c3135c97c",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/vqtdata.h",
+      "generated_as": "vqtdata.h",
+      "sha256_upstream": "65335bc510cca5229749c6fb259ae58b65fe8a783f64ba09a0a6b6d2152f6ad4",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/core/core.h",
+      "generated_as": "core.h",
+      "sha256_upstream": "4053c0b832469d1bca4292816d1e407712f79e7cf16d4b41c9fcdf59f5d71705",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/core/altfont.inl",
+      "generated_as": "altfont.inl",
+      "sha256_upstream": "f6861b985eb659fd51272462bf386539782ffb03ef127f379838f1549c1948a9",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/core/font.inl",
+      "generated_as": "font.inl",
+      "sha256_upstream": "57a0496edb7195c30b7c18a8bc0ea03805a784d8b7b443b23af0d9e7c83cb6da",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/tic.h",
+      "generated_as": "tic.h",
+      "sha256_upstream": "ecb7f7b8f9dcbbfd6207bef66947fb18cb130ef480880254c48e0d5c4b5fec4a",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/defines.h",
+      "generated_as": "defines.h",
+      "sha256_upstream": "de4b01deb59db712a32efd707313babdc74e44018e80a4167a110d45a11f8696",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/api.h",
+      "generated_as": "api.h",
+      "sha256_upstream": "bbaa5803af2d2deaa5c1460d09c6650b08ccf82eb1bb073917110f2558798b28",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/tic_assert.h",
+      "generated_as": "tic_assert.h",
+      "sha256_upstream": "9575efecf6134f7ab7b7ebeff41202a2e1410626ce93f7cd53e66432a26191e0",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/cart.h",
+      "generated_as": "cart.h",
+      "sha256_upstream": "9b7cbd27f710767958896633819c14f521c0b6a85efb649b2a04958ef295f837",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/tools.h",
+      "generated_as": "tools.h",
+      "sha256_upstream": "729f6da3e5f999d4cd98974f70b72ee74c4ec7eefaf9bceb336f041a590d42b1",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/fontmap.h",
+      "generated_as": "fontmap.h",
+      "sha256_upstream": "3eaa42b40b9c2a85f4e29f086cdbb82c3242ae6823e8a53ee1e2f8ff5d21485b",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/tilesheet.h",
+      "generated_as": "tilesheet.h",
+      "sha256_upstream": "8777ccd293eb0c7719f4ec727832518bb392cf0c88e371a0e066e4b37912f527",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/script.h",
+      "generated_as": "script.h",
+      "sha256_upstream": "b56de4fe947f9989733006186c30dd863e19f2737479a2643818b566ebf3cc2f",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/fft.h",
+      "generated_as": "fft.h",
+      "sha256_upstream": "8af1404f772926cc9abf94e069c3cdd46fe2cfd3df115fd57ac26b6798da737d",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/vqt.h",
+      "generated_as": "vqt.h",
+      "sha256_upstream": "7105ddb42d1f31be436562b4d33a625bdf694ae3c1de2ac875732f057a1a1570",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/vqt_kernel.h",
+      "generated_as": "vqt_kernel.h",
+      "sha256_upstream": "64c3cc3522f966c100d994250f1e178f0e86964f59fb8396b66e9bdd935b1494",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/ext/kiss_fft.h",
+      "generated_as": "kiss_fft.h",
+      "sha256_upstream": "9d6c7ddf520932c0aad669c86c064a24e571e594681be9f1491c14c9c9c75693",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/kiss_fftr.h",
+      "generated_as": "kiss_fftr.h",
+      "sha256_upstream": "a0f72c1bddc3126d7a51ad80e965b58f6af77e4419aa882a0b11951e783632a8",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/_kiss_fft_guts.h",
+      "generated_as": "_kiss_fft_guts.h",
+      "sha256_upstream": "1d7c2acb21b9ae2331799e8600ad9309a359208ecdf0cc1cad48e28c441016dc",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/kiss_fft_log.h",
+      "generated_as": "kiss_fft_log.h",
+      "sha256_upstream": "48b089fccb815b535dcbee88bbcabac702b5f29408563d2cc1d8a311be089afc",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/ext/png.h",
+      "generated_as": "png.h",
+      "sha256_upstream": "715f2282ed1c309688200af3a5b42729591c6bbb6458fbaa15ed53adf12e5556",
+      "patched": false
+    },
+    {
+      "upstream_path": "include/retro_endianness.h",
+      "generated_as": "retro_endianness.h",
+      "sha256_upstream": "75d9f83ec1c847fcbc9628343ccf0c02bd2ac1218064ea1ca618ce8e3cf52cf9",
+      "patched": false
+    },
+    {
+      "upstream_path": "include/retro_inline.h",
+      "generated_as": "retro_inline.h",
+      "sha256_upstream": "bc26cdbe369e42bc95b6ee08168554d06de9c55d54e128ee7da14058a5cf33f8",
+      "patched": false
+    },
+    {
+      "upstream_path": "include/tic80.h",
+      "generated_as": "tic80.h",
+      "sha256_upstream": "054beb63b43030b417811684f8d42a43d1e3c95fb29dfe4b720fe520f66e4746",
+      "patched": false
+    },
+    {
+      "upstream_path": "include/tic80_config.h",
+      "generated_as": "tic80_config.h",
+      "sha256_upstream": "b66a67e00ac2c27cbdebb1a26802bdfbea3d16022a95cc6b71cc6bd9f8721bf6",
+      "patched": false
+    },
+    {
+      "upstream_path": "include/tic80_types.h",
+      "generated_as": "tic80_types.h",
+      "sha256_upstream": "f0da7a79bc164f49907905e44c8746a6f96435bdadb16134d4ff669ae53b04df",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/api/lua.c",
+      "generated_as": "lua.c",
+      "sha256_upstream": "89c175b3d4bf9302af8788e5bd3623f971cc9125a95cc2c597f0e3913a9cf65f",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/api/luaapi.c",
+      "generated_as": "luaapi.c",
+      "sha256_upstream": "5d6852921b09b03da8d72f5c1e0d3a813409a90a0c586e60652524eb68b3f64f",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/api/parse_note.c",
+      "generated_as": "parse_note.c",
+      "sha256_upstream": "a2668cf6f61c7414bfb3623201af9608c6129e25832b34a6f26d7b2b26d74749",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/api/luaapi.h",
+      "generated_as": "luaapi.h",
+      "sha256_upstream": "870e031cdfe2ab7f935c39a77718d8f47e465157dcc4f150108582cf91cc259b",
+      "patched": false
+    },
+    {
+      "upstream_path": "src/api/fennel.c",
+      "generated_as": "fennel.c",
+      "sha256_upstream": "4775ea5d61d03edc675bd163dc60294c797582149b32a954d3f51eb8ab6e609e",
+      "patched": true
+    },
+    {
+      "upstream_path": "vendor/fennel/fennel.h",
+      "generated_as": "fennel.h",
+      "sha256_upstream": "b75c86fb93b7862aa2b4630e04c08a29cd12dd15561280e39f8ec7b6f9f79e39",
+      "patched": true
+    },
+    {
+      "upstream_path": "src/api/moonscript.c",
+      "generated_as": "moonscript.c",
+      "sha256_upstream": "7fc363ebcba1851bf026f4aed6af38831f3a68bcee526e136606ec2c8430730f",
+      "patched": true
+    },
+    {
+      "upstream_path": "vendor/moonscript/moonscript.h",
+      "generated_as": "moonscript.h",
+      "sha256_upstream": "f4ccfc708aed4e5dc57197ac10e4e79435e71edf24fd17fe3ae63bbcf6b4352b",
+      "patched": true
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpcap.c",
+      "generated_as": "lpcap.c",
+      "sha256_upstream": "b96c8b6373610e41ef505e56f9b6e14924e6baf6783fade4ec9316062a2db399",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpcode.c",
+      "generated_as": "lpcode.c",
+      "sha256_upstream": "2e83c829e420ef3841874e9fc1f5d53ecfe2f8870d96db807f957ab7a08a357a",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpcset.c",
+      "generated_as": "lpcset.c",
+      "sha256_upstream": "4bd61ac71d4038fe4ae4a03d02d878f478c90562537923b024f1f8ad12475227",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpprint.c",
+      "generated_as": "lpprint.c",
+      "sha256_upstream": "f638c7589ee0046aa11a50012daf93e0cef9eff195f5974add4c8c09f95956ef",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lptree.c",
+      "generated_as": "lptree.c",
+      "sha256_upstream": "817c1975ed161e36345993a43a7de1e153620d15325b386c2c7842edd3fb42f4",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpvm.c",
+      "generated_as": "lpvm.c",
+      "sha256_upstream": "15a0c83ef8284126dd02f7b25c1149ea04e0247241288fccd73beddb7143b919",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpcap.h",
+      "generated_as": "lpcap.h",
+      "sha256_upstream": "ad1236e183251cc2d7746ff732de323d79b5f2e02a6061c5962ebbc21958e1d3",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpcode.h",
+      "generated_as": "lpcode.h",
+      "sha256_upstream": "ee828050d2d9f9513deca2946b0be8a87fd3a526615d8c1537772a2b4b03b26d",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpcset.h",
+      "generated_as": "lpcset.h",
+      "sha256_upstream": "20873e9389c56ca051bab02d0b8518174d02a5db0b551e943a8afaa6e265c45c",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpprint.h",
+      "generated_as": "lpprint.h",
+      "sha256_upstream": "5af8e24fd50290116339954afca75b70c190a64a35584ea16b8d3882ba576857",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lptree.h",
+      "generated_as": "lptree.h",
+      "sha256_upstream": "a90b1c27cf82e5ac4cf26ccdec353e96dd9cd15da8eae8865d5ccb12fb29121d",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lpvm.h",
+      "generated_as": "lpvm.h",
+      "sha256_upstream": "58b9c1c8689b7926b9365ad300d9eb9d058f4bb8432cf0efe878fb1d969cf7d2",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lpeg/lptypes.h",
+      "generated_as": "lptypes.h",
+      "sha256_upstream": "d44cdbb2a1a94cc3fd8a05c0a2ac8ff10ca148422ad38d9a0039b27fbddaf7ce",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/blip-buf/blip_buf.c",
+      "generated_as": "blip_buf.c",
+      "sha256_upstream": "89e60b129004b756ee34b94c2b01346281eea3ebd0eaff4166d63cfc5ecfb5cd",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/blip-buf/blip_buf.h",
+      "generated_as": "blip_buf.h",
+      "sha256_upstream": "0af71fe3b0d2859e9614add4d19cb9d2a046fd6bea51d2acbd81a6ffefa342b9",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lapi.c",
+      "generated_as": "lapi.c",
+      "sha256_upstream": "82d3ef91b436dbff1e4f24db99872613f87daa3bf81541e2809fec2bcd242e77",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lcode.c",
+      "generated_as": "lcode.c",
+      "sha256_upstream": "6f99ec620c52847cf561fede4a379ed79da68a1e5e4ea7db26962d8cddcfe163",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lctype.c",
+      "generated_as": "lctype.c",
+      "sha256_upstream": "ef7689da632ef6c1498f07622059d082b8f10db7f807e836308121304680dbeb",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ldebug.c",
+      "generated_as": "ldebug.c",
+      "sha256_upstream": "65f67d06b13dfd77757caa38152f56ddab1dfed6afbf89a30b5219bdbc5d4779",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ldo.c",
+      "generated_as": "ldo.c",
+      "sha256_upstream": "2d0a7727deef66a04a455a4616c92931d2fafc08b140b4a3f3afa805e9921dab",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ldump.c",
+      "generated_as": "ldump.c",
+      "sha256_upstream": "a49a25e1358d49cc18bbe1b9e2b58ac3b661bc59326299b16227db41c3530823",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lfunc.c",
+      "generated_as": "lfunc.c",
+      "sha256_upstream": "6bf0b54c3a55120986a1b84e8bd2ab651933df57ca27d1c2136ed9af1cfbb195",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lgc.c",
+      "generated_as": "lgc.c",
+      "sha256_upstream": "2946af80a79c3744b0fd04cf82d2b3d6bb304f4d66280d43a30f7ace741fe1e6",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/llex.c",
+      "generated_as": "llex.c",
+      "sha256_upstream": "1445cdf2ce87725450ecc3f7d092673989e0581b2e7413cdbdaac689a98c7dc4",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lmem.c",
+      "generated_as": "lmem.c",
+      "sha256_upstream": "d98f0b5065198ba10f3c4a34f1945502732450e44bf9765a5523e9f8a5594f2a",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lobject.c",
+      "generated_as": "lobject.c",
+      "sha256_upstream": "2b1be9b1bb9729899e14e2833adaa268e249d462ccf5b4407bee8313212259af",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lopcodes.c",
+      "generated_as": "lopcodes.c",
+      "sha256_upstream": "01ec54f3c53e2485e2ed43e396e9460f393e3db21782901dc656df6f41cee7e7",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lparser.c",
+      "generated_as": "lparser.c",
+      "sha256_upstream": "8877d5d8bc6344eec579b7171b248c7b5dd84362e991e2585d520f9b96fc720f",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lstate.c",
+      "generated_as": "lstate.c",
+      "sha256_upstream": "65d3410a7881118a7a54184b857c88ae9142d5df8f8321ede300e1ad449d491f",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lstring.c",
+      "generated_as": "lstring.c",
+      "sha256_upstream": "1fe5411f41a41f4613d7d199fd9c77c17a6dfbdb568bb4b6b90abd628470b89a",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ltable.c",
+      "generated_as": "ltable.c",
+      "sha256_upstream": "e927bd16a56bd2fef893cdbea4d06232c807c942dd4c09505578923b6090aada",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ltm.c",
+      "generated_as": "ltm.c",
+      "sha256_upstream": "aa755ae6bf963c9bd7a63b9ccb8c3c4797e45a385afcae9bfe550b6c2be02c07",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lundump.c",
+      "generated_as": "lundump.c",
+      "sha256_upstream": "1183d9a46a06baf33af6900203aed8c04b3e59128f6645af0a2a6d7dd8da3a7c",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lvm.c",
+      "generated_as": "lvm.c",
+      "sha256_upstream": "70b57c5a2f2ba8f19d48b0dacd1ee23ee28323ba084bef2a2686348cee5d96a4",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lzio.c",
+      "generated_as": "lzio.c",
+      "sha256_upstream": "3e08652a4178d4d8bab91309f138ae1caa2d804774f6a72ce28162e41a49e113",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lauxlib.c",
+      "generated_as": "lauxlib.c",
+      "sha256_upstream": "032f0b05e878eac032b080c921480c99f05bb76bd1bd115b0cb53f7b36e50a90",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lbaselib.c",
+      "generated_as": "lbaselib.c",
+      "sha256_upstream": "82859824326ca8e74dcabcca73003c18cde1cad3109c143a980fd7dbf4c56d68",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lcorolib.c",
+      "generated_as": "lcorolib.c",
+      "sha256_upstream": "10e692df2593d37a088f833d0c1f3e2ecb797ea54e57f0fb231f1ea95188d7ce",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ldblib.c",
+      "generated_as": "ldblib.c",
+      "sha256_upstream": "6f22c4d8384af630d1c701041ff874bcca8ae53a5788405000df0be77e526c71",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/liolib.c",
+      "generated_as": "liolib.c",
+      "sha256_upstream": "2da9342dc01f0ebf8ebd5852bd0b13aa67ddf0e28135a9caf14d3f0b2be403bc",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lmathlib.c",
+      "generated_as": "lmathlib.c",
+      "sha256_upstream": "40c2a16f918d640829042e5b1df5e2ffa20c5efe6bc2aa743b3cca9413f62d70",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/loslib.c",
+      "generated_as": "loslib.c",
+      "sha256_upstream": "40761936ec3047e9a1f14864ce937bb87861452df02df8e683cda0c371b818bd",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lstrlib.c",
+      "generated_as": "lstrlib.c",
+      "sha256_upstream": "4a9e9ce6722e7e3432cc3c7381d20088c47b5276062605596dda3a30b72e22b2",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ltablib.c",
+      "generated_as": "ltablib.c",
+      "sha256_upstream": "604e43b05b4bf1a9b25c5f023c000022875d792410ff1895083d9f6a051ce283",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lutf8lib.c",
+      "generated_as": "lutf8lib.c",
+      "sha256_upstream": "64bafbb98a0682dbe731e4dbef404537d30ef3d8a8694e6037aca982e8579abf",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/loadlib.c",
+      "generated_as": "loadlib.c",
+      "sha256_upstream": "0517816a39ed07ae05ba51ba236f789cea2f9e50a8a884448d0aefcbb969edb1",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/linit.c",
+      "generated_as": "linit.c",
+      "sha256_upstream": "ed19bbd23e8fa135151db5e61d6e9337f32febd938b9e277b7324824d7f7d9f8",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lbitlib.c",
+      "generated_as": "lbitlib.c",
+      "sha256_upstream": "ecba028053a9a20b0ca179ea45ffefee3f4e351899356bd642e7b9abb23677a0",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lapi.h",
+      "generated_as": "lapi.h",
+      "sha256_upstream": "e3047f6c9b8eafd1bece0e4984be29ddb440a449ecaf27c6e9c0bdf37c05a237",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lauxlib.h",
+      "generated_as": "lauxlib.h",
+      "sha256_upstream": "b402036cde8fcc9180d28ead326cdac20381a352561c4cfd4fc11cf92aeea85b",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lcode.h",
+      "generated_as": "lcode.h",
+      "sha256_upstream": "16dcc44abd4c09d54fb78d44aac1a4e15691c90409260cd45aeee4add48d8cee",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lctype.h",
+      "generated_as": "lctype.h",
+      "sha256_upstream": "8af05e71837aa8ad8539c4ebd0e17f8a46e02e7b01e7ff1b5c13bf569f64805b",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ldebug.h",
+      "generated_as": "ldebug.h",
+      "sha256_upstream": "79c3ffcf75a66b1ee832ec7b3a2c4ecd9609b729eab0ed5bb4fe3807248cd261",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ldo.h",
+      "generated_as": "ldo.h",
+      "sha256_upstream": "e2f95025af7c0430375704655deb737446ca16680593a5a3a9eae545c1da34a5",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lfunc.h",
+      "generated_as": "lfunc.h",
+      "sha256_upstream": "93d06a45223101d7c65e617e808d70e7b2bbd166840c6898ae89f7ba5b9f3c0c",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lgc.h",
+      "generated_as": "lgc.h",
+      "sha256_upstream": "e50b1ae3f53d0bc88d9a3c1a139622fba6d80bd00a41e6205fa2bd6e1b599326",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/llex.h",
+      "generated_as": "llex.h",
+      "sha256_upstream": "cf38677869f342c6495886bd7b883926bcceecdf111918e77951efcf98a59592",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/llimits.h",
+      "generated_as": "llimits.h",
+      "sha256_upstream": "040e379fe01874d6955160d7cbbc4de8c6a603477282b46c09a030e8228cba8e",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lmem.h",
+      "generated_as": "lmem.h",
+      "sha256_upstream": "647d7abb4c1409e3d2737c938b5b3e880e3675d061f39cd2ad5ff7ea2b743a35",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lobject.h",
+      "generated_as": "lobject.h",
+      "sha256_upstream": "dcf71ef0b0b262db8620eab9bb5c299e4c74d9039c0647fa85ff2771df7b8eba",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lopcodes.h",
+      "generated_as": "lopcodes.h",
+      "sha256_upstream": "f6ed980dc9cab58f1392757baabc9f1fecf5823148ca10c968c6f79fad7cda36",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lparser.h",
+      "generated_as": "lparser.h",
+      "sha256_upstream": "dd8a2820db595f5caf8df670bc95f4d98d09ebcc4614352283c5f14d71dc1881",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lprefix.h",
+      "generated_as": "lprefix.h",
+      "sha256_upstream": "e0c0fcc19ae3d98f87df6a55b9ae7b4aaee1a0173f8aecd2c0fbfac5aba1ddd2",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lstate.h",
+      "generated_as": "lstate.h",
+      "sha256_upstream": "cd2b5dbed9a56b1fb2008e5cc59908ad2a0cf1d74316deb6aef347bc856b6ae8",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lstring.h",
+      "generated_as": "lstring.h",
+      "sha256_upstream": "19ed50c84d033c5a2ced831c1a0bb1ec50e7605db912455100488645c6746f1c",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ltable.h",
+      "generated_as": "ltable.h",
+      "sha256_upstream": "fc2d833300726ed3f196a986d8e21a02344df27e6061147078a129cb92905620",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ltests.h",
+      "generated_as": "ltests.h",
+      "sha256_upstream": "fb569fc1e4590706daac9ebccf9b217b82dc6d706a2a0246a0b6806d9f65c943",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/ltm.h",
+      "generated_as": "ltm.h",
+      "sha256_upstream": "af6f29d9a877f44789b07bb57083d442601f919a39f72591acd9ae08f4465fa4",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lua.h",
+      "generated_as": "lua.h",
+      "sha256_upstream": "d05e8e3b199aa51fec7c3d40f058a1e4f9aa76bb0587a9fe211f00c800f71a9d",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/luaconf.h",
+      "generated_as": "luaconf.h",
+      "sha256_upstream": "3c8b9d0205af7020728e345a69799b0aa25c662eec28ea04efcca65c4dac7a7d",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lualib.h",
+      "generated_as": "lualib.h",
+      "sha256_upstream": "ff460960aad15065580bbd64a49dcd73e9b9d728209a1d0dfedee4817c6f0543",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lundump.h",
+      "generated_as": "lundump.h",
+      "sha256_upstream": "2a6431d92cbddb2026f400d42f023747df0a96b286c3fc394a7622b38667bd35",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lvm.h",
+      "generated_as": "lvm.h",
+      "sha256_upstream": "adc7d6a0514d85c871323ecc393528d6724a8517664d8c4a0d627477f887076c",
+      "patched": false
+    },
+    {
+      "upstream_path": "vendor/lua/lzio.h",
+      "generated_as": "lzio.h",
+      "sha256_upstream": "6321310217c0de5f1a9ea8fd526aa612af3e30c7ce8263acd75a4cea9d3a34c2",
+      "patched": false
+    },
+    {
+      "upstream_path": null,
+      "generated_as": "tic_inflate.h",
+      "sha256_upstream": null,
+      "patched": false,
+      "note": "authored, see TIC_INFLATE_H in migrate_from_tic80.py"
+    },
+    {
+      "upstream_path": null,
+      "generated_as": "tic_inflate.c",
+      "sha256_upstream": null,
+      "patched": false,
+      "note": "authored, see TIC_INFLATE_C in migrate_from_tic80.py"
+    },
+    {
+      "upstream_path": null,
+      "generated_as": "zip.c",
+      "sha256_upstream": null,
+      "patched": false,
+      "note": "authored, see STUB_ZIP_C in migrate_from_tic80.py"
+    },
+    {
+      "upstream_path": null,
+      "generated_as": "png.c",
+      "sha256_upstream": null,
+      "patched": false,
+      "note": "authored, see STUB_PNG_C in migrate_from_tic80.py"
+    },
+    {
+      "upstream_path": null,
+      "generated_as": "tic_arduino_defines.h",
+      "sha256_upstream": null,
+      "patched": false,
+      "note": "authored, see ARDUINO_DEFINES_HEADER in migrate_from_tic80.py"
+    },
+    {
+      "upstream_path": null,
+      "generated_as": "runtime_versions.h",
+      "sha256_upstream": null,
+      "patched": false,
+      "note": "authored, see STUB_RUNTIME_VERSIONS_H in migrate_from_tic80.py"
+    },
+    {
+      "upstream_path": null,
+      "generated_as": "tic80_generated.manifest.json",
+      "sha256_upstream": null,
+      "patched": false,
+      "note": "this manifest itself"
+    }
+  ]
+}

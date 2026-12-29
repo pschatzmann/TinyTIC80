@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classtic80__arduino_1_1TIC80.html" title="Runs one TIC&#45;80 cart on a TinyGPU board: owns the engine instance, the on&#45;screen framebuffer,..." alt="" coords="5,32,64,60"/>
+<area shape="rect" id="node2" href="$classtic80__arduino_1_1TIC80FS.html" title=" " alt="" coords="112,5,250,33"/>
+<area shape="rect" id="node3" href="$classtic80__arduino_1_1TIC80FS.html" title="TIC80 subclass that adds filesystem methods, parameterised on the filesystem type so it works with an..." alt="" coords="114,57,248,85"/>
+</map>

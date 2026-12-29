@@ -1,0 +1,4 @@
+<map id="DesktopKeyboardHIDInput" name="DesktopKeyboardHIDInput">
+<area shape="rect" id="node1" title="Desktop stand&#45;in for a BLE/USB gamepad: polls SDL2&#39;s keyboard state each loop() and reports it as a T..." alt="" coords="5,81,199,109"/>
+<area shape="rect" id="node2" title=" " alt="" coords="63,5,141,33"/>
+</map>

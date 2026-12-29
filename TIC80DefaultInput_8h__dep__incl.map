@@ -1,0 +1,4 @@
+<map id="src/tic80&#45;input/TIC80DefaultInput.h" name="src/tic80&#45;input/TIC80DefaultInput.h">
+<area shape="rect" id="node1" title="Platform&#45;selected HID input so sketches need no #ifdef blocks." alt="" coords="5,5,209,50"/>
+<area shape="rect" id="node2" href="$TIC80Input_8h.html" title="Convenience header — includes all HID input helpers: TIC80TouchInput, TIC80DefaultInput,..." alt="" coords="44,98,170,126"/>
+</map>

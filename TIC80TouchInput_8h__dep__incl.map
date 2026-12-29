@@ -1,0 +1,6 @@
+<map id="src/tic80&#45;input/TIC80TouchInput.h" name="src/tic80&#45;input/TIC80TouchInput.h">
+<area shape="rect" id="node1" title="Touch&#45;panel HID input for TIC&#45;80: swipe gestures map to the d&#45;pad and face&#45;button taps (from on&#45;scree..." alt="" coords="70,5,262,50"/>
+<area shape="rect" id="node2" href="$TIC80Input_8h.html" title="Convenience header — includes all HID input helpers: TIC80TouchInput, TIC80DefaultInput,..." alt="" coords="5,98,132,126"/>
+<area shape="rect" id="node3" href="$TIC80MenuApp_8h.html" title="Ready&#45;made TinyMaterialDesign chrome for TinyTIC80. The sketch adds menu items before begin() — built..." alt="" coords="156,98,371,126"/>
+<area shape="rect" id="node4" href="$TIC80GUI_8h.html" title="Convenience header — includes all TinyMaterialDesign&#45;based UI classes: TIC80View, TIC80GamepadButton,..." alt="" coords="204,174,322,201"/>
+</map>

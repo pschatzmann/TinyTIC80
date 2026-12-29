@@ -1,0 +1,6 @@
+<map id="src/tic80&#45;gui/TIC80MaterialView.h" name="src/tic80&#45;gui/TIC80MaterialView.h">
+<area shape="rect" id="node1" title=" " alt="" coords="9,5,205,50"/>
+<area shape="rect" id="node2" href="$TIC80GUI_8h.html" title="Convenience header — includes all TinyMaterialDesign&#45;based UI classes: TIC80View, TIC80GamepadButton,..." alt="" coords="95,174,212,201"/>
+<area shape="rect" id="node3" href="$TIC80App_8h.html" title="TinyTIC80 as a TinyOS app: runs TIC&#45;80 carts from the Files browser or from the home screen (last car..." alt="" coords="23,98,191,126"/>
+<area shape="rect" id="node4" href="$TIC80MenuApp_8h.html" title="Ready&#45;made TinyMaterialDesign chrome for TinyTIC80. The sketch adds menu items before begin() — built..." alt="" coords="215,98,431,126"/>
+</map>

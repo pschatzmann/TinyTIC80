@@ -1,0 +1,14 @@
+<map id="src/TIC80.h" name="src/TIC80.h">
+<area shape="rect" id="node1" title="Arduino adapter around the vendored TIC&#45;80 fantasy console engine (the flat set of files in this same..." alt="" coords="397,5,490,33"/>
+<area shape="rect" id="node2" href="$TIC80_8cpp.html" title=" " alt="" coords="5,90,114,117"/>
+<area shape="rect" id="node3" href="$TIC80FS_8h.html" title=" " alt="" coords="203,182,311,210"/>
+<area shape="rect" id="node6" href="$TIC80App_8h.html" title="TinyTIC80 as a TinyOS app: runs TIC&#45;80 carts from the Files browser or from the home screen (last car..." alt="" coords="666,182,834,210"/>
+<area shape="rect" id="node7" href="$TIC80DeviceBase_8h.html" title=" " alt="" coords="138,81,355,126"/>
+<area shape="rect" id="node9" href="$TIC80GamepadPanel_8h.html" title="On&#45;screen gamepad panel: d&#45;pad + face buttons + START, wired to TIC80." alt="" coords="336,174,541,218"/>
+<area shape="rect" id="node10" href="$TIC80MaterialView_8h.html" title=" " alt="" coords="501,81,698,126"/>
+<area shape="rect" id="node11" href="$TIC80DesktopInput_8h.html" title="Desktop&#45;only (#ifndef ESP32) input helper: a thid::HIDInput that polls SDL2&#39;s keyboard state and repo..." alt="" coords="798,81,1007,126"/>
+<area shape="rect" id="node4" href="$TIC80MenuApp_8h.html" title="Ready&#45;made TinyMaterialDesign chrome for TinyTIC80. The sketch adds menu items before begin() — built..." alt="" coords="254,266,470,294"/>
+<area shape="rect" id="node5" href="$TIC80GUI_8h.html" title="Convenience header — includes all TinyMaterialDesign&#45;based UI classes: TIC80View, TIC80GamepadButton,..." alt="" coords="449,342,566,370"/>
+<area shape="rect" id="node8" href="$TIC80Device_8h.html" title="Board + audio + storage for TinyTIC80. Includes all device classes behind the common TIC80Device base..." alt="" coords="40,182,178,210"/>
+<area shape="rect" id="node12" href="$TIC80Input_8h.html" title="Convenience header — includes all HID input helpers: TIC80TouchInput, TIC80DefaultInput,..." alt="" coords="859,182,985,210"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="TIC80" name="TIC80">
+<area shape="rect" id="node1" title="Runs one TIC&#45;80 cart on a TinyGPU board: owns the engine instance, the on&#45;screen framebuffer,..." alt="" coords="25,98,84,126"/>
+<area shape="rect" id="node2" href="$structtic80__arduino_1_1TIC80_1_1MouseState.html" title=" " alt="" coords="5,5,104,33"/>
+</map>

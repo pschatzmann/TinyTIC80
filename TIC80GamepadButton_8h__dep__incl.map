@@ -1,0 +1,6 @@
+<map id="src/tic80&#45;gui/TIC80GamepadButton.h" name="src/tic80&#45;gui/TIC80GamepadButton.h">
+<area shape="rect" id="node1" title="Press&#45;and&#45;hold widget for on&#45;screen gamepad buttons." alt="" coords="5,5,211,50"/>
+<area shape="rect" id="node2" href="$TIC80GUI_8h.html" title="Convenience header — includes all TinyMaterialDesign&#45;based UI classes: TIC80View, TIC80GamepadButton,..." alt="" coords="31,266,148,294"/>
+<area shape="rect" id="node3" href="$TIC80GamepadPanel_8h.html" title="On&#45;screen gamepad panel: d&#45;pad + face buttons + START, wired to TIC80." alt="" coords="76,98,281,143"/>
+<area shape="rect" id="node4" href="$TIC80MenuApp_8h.html" title="Ready&#45;made TinyMaterialDesign chrome for TinyTIC80. The sketch adds menu items before begin() — built..." alt="" coords="127,191,342,218"/>
+</map>
